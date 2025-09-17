@@ -6,8 +6,13 @@ Dit programma verbindt fysieke therapie, inzichtgevende opdrachten en in het wat
 **Design challenge: Ontwerp een intuïtieve en gebruiksvriendelijke webtool die LongCOVID-patiënten en hun zorgverleners ondersteunt bij het monitoren van herstel. De tool moet visueel aantrekkelijk zijn, eenvoudig te navigeren en betrouwbare data bieden over de voortgang van het herstel. Daarnaast moet de tool gepersonaliseerde inzichten en aanbevelingen geven op basis van de individuele hersteltrajecten van patiënten.**
 
 ## Resources
-[Design](...)  
-[Content](...)
+### Design
+[Brochure Zelfzorg aan Zee](https://github.com/fdnd-agency/herstelkompas/blob/main/design/Brochure%20-%20Zelfzorg%20aan%20Zee.pdf)  
+[Website Zelfzorg aan Zee](https://www.zelfzorgaanzee.com/)
+
+### Content 
+[Voorbeeld rapport](https://github.com/fdnd-agency/herstelkompas/blob/main/content/Individueel-rapport-Nicole.ZelfzorgaanZee.pdf.pdf)  
+[Bingo kaarten](https://github.com/fdnd-agency/herstelkompas/blob/main/content/activiteiten-bingo.pdf)  
 
 ## Studentenwerk
 
