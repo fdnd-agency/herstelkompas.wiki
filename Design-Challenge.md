@@ -16,13 +16,14 @@ Dit programma verbindt fysieke therapie, inzichtgevende opdrachten en in het wat
 
 ## Studentenwerk
 
-**Sprint 14: Lose Your Head**  
+**Sprint 14: Lose Your Head** 
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Dylan
+* Ties
+* Kerem 
+
+[repository](https://github.com/fdnd-agency/herstelkompas)  
+[live site](...)
 
  
 
