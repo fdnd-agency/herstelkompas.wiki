@@ -14,16 +14,9 @@ Dit programma verbindt fysieke therapie, inzichtgevende opdrachten en in het wat
 [Voorbeeld rapport](https://github.com/fdnd-agency/herstelkompas/blob/main/content/Individueel-rapport-Nicole.ZelfzorgaanZee.pdf.pdf)  
 [Bingo kaarten](https://github.com/fdnd-agency/herstelkompas/blob/main/content/activiteiten-bingo.pdf)  
 
-## Studentenwerk
+### Directus API Endpoints
+...
 
-**Sprint 14: Lose Your Head** 
-
-* Dylan
-* Ties
-* Kerem 
-
-[repository](https://github.com/fdnd-agency/herstelkompas)  
-[live site](...)
 
  
 
