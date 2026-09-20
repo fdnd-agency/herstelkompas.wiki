@@ -10,8 +10,9 @@ Dit programma verbindt fysieke therapie, inzichtgevende opdrachten en in het wat
 * [Project board](https://github.com/orgs/fdnd-agency/projects/85)
 
 ### Design
-[Brochure Zelfzorg aan Zee](https://github.com/fdnd-agency/herstelkompas/blob/main/design/Brochure%20-%20Zelfzorg%20aan%20Zee.pdf)  
-[Website Zelfzorg aan Zee](https://www.zelfzorgaanzee.com/)
+* [Figma design](https://www.figma.com/design/JlqDZMSLoU9NMV7iWYcDe6/Herstelkompas?node-id=810-223&t=kNfS1cTAWv4NKLwM-0)
+* [Brochure Zelfzorg aan Zee](https://github.com/fdnd-agency/herstelkompas/blob/main/design/Brochure%20-%20Zelfzorg%20aan%20Zee.pdf)  
+* [Website Zelfzorg aan Zee](https://www.zelfzorgaanzee.com/)
 
 ### Content 
 [Voorbeeld rapport](https://github.com/fdnd-agency/herstelkompas/blob/main/content/Individueel-rapport-Nicole.ZelfzorgaanZee.pdf.pdf)  
